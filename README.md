@@ -1,4 +1,3 @@
-<!-- Replace 'your-username' with your actual GitHub and social handles -->
 <div align="center">
 
 <!-- Animated Header -->
@@ -12,6 +11,7 @@
 *Creative developer bridging the gap between seamless design and robust architecture.* 
 
 <p align="center">
+  <!-- Replace the href links with your actual social URLs -->
   <a href="https://instagram.com/your-username" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
@@ -27,9 +27,9 @@
 
 ### ✨ My GitHub Journey
 
-<!-- GitHub Stats & Streak Cards -->
-<img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="195" alt="GitHub Stats" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=your-username&theme=tokyonight&hide_border=true&background=0D1117" height="195" alt="GitHub Streak" />
+<!-- GitHub Stats & Streak Cards linked to Abhijith-web-dev -->
+<img src="https://github-readme-stats.vercel.app/api?username=Abhijith-web-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" height="195" alt="GitHub Stats" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Abhijith-web-dev&theme=tokyonight&hide_border=true&background=0D1117" height="195" alt="GitHub Streak" />
 
 ---
 
@@ -44,11 +44,11 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| **[TradeX](#)** | Cross-platform mobile trading app with seamless over-the-air (OTA) updates. | Flutter, Dart |
-| **[PromptBuddy](#)** | Community-driven AI prompt discovery platform. | React.js, Firebase |
-| **[WebAid](#)** | Browser-based utility toolkit integrating tools for developers and designers. | Web Stack |
-| **[Folient](#)** | Automated portfolio builder utilizing dynamic data rendering. | Next.js, Firebase |
-| **[Rentora](#)** | P2P rental marketplace app featuring cryptographic device-level verification. | Flutter, Dart |
+| **[TradeX](https://github.com/Abhijith-web-dev/TradeX)** | Cross-platform mobile trading app with seamless over-the-air (OTA) updates. | Flutter, Dart |
+| **[PromptBuddy](https://github.com/Abhijith-web-dev/PromptBuddy)** | Community-driven AI prompt discovery platform. | React.js, Firebase |
+| **[WebAid](https://github.com/Abhijith-web-dev/WebAid)** | Browser-based utility toolkit integrating tools for developers and designers. | Web Stack |
+| **[Folient](https://github.com/Abhijith-web-dev/Folient)** | Automated portfolio builder utilizing dynamic data rendering. | Next.js, Firebase |
+| **[Rentora](https://github.com/Abhijith-web-dev/Rentora)** | P2P rental marketplace app featuring cryptographic device-level verification. | Flutter, Dart |
 
 <br/>
 
