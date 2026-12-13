@@ -1,7 +1,9 @@
-
+ 
 <div align="center">
 
 <img src="https://abhijith-dev-io.web.app/logo.webp" width="90" alt="Abhijith Logo" />
+
+<br/>
 
 # Abhijith
 
@@ -9,7 +11,7 @@
 
 **Engineering scalable systems into intuitive experiences.**
 
-MCA Graduate and Technical Trainer merging high-performance architecture
+MCA Graduate and Technical Trainer merging high-performance architecture  
 with generative AI workflows to build next-generation software products.
 
 <br/>
@@ -19,7 +21,7 @@ with generative AI workflows to build next-generation software products.
 
 <br/>
 
-<img src="https://abhijith-dev-io.web.app/imagedp_portrait.webp" width="200" alt="Abhijith Portrait" />
+<img src="https://abhijith-dev-io.web.app/imagedp_portrait.webp" width="200" style="border-radius:12px;" alt="Abhijith Portrait" />
 
 </div>
 
@@ -34,10 +36,11 @@ with generative AI workflows to build next-generation software products.
 
 </div>
 
+<br/>
+
 ---
 
 ## ABOUT ME
-
 ### From Foundational Code to AI-Augmented Architecture.
 
 My journey into software engineering began with a passion for logic and structured problem-solving during my **Bachelor of Computer Applications (BCA)**. Wanting to dive deeper into system design, advanced algorithms, and enterprise-grade architecture, I pursued and completed my **Master of Computer Applications (MCA)**.
@@ -46,7 +49,7 @@ This academic milestone gave me the core engineering principles required to desi
 
 However, modern software development is changing rapidly. Rather than relying solely on traditional development lifecycles, I have integrated **AI-assisted development and automation** directly into my engineering pipeline.
 
-By leveraging AI tools for rapid layout prototyping, generative asset creation, and automated deployment architectures, I bridge the gap between design vision and production-ready code.
+By leveraging cutting-edge AI tools for rapid layout prototyping, precise generative asset creation, and automated deployment architectures, I bridge the gap between design vision and production-ready code.
 
 As both a full-stack engineer and a technical trainer, my mission is to build robust, cross-platform applications that push the boundaries of what a single developer can accomplish.
 
@@ -65,7 +68,7 @@ As both a full-stack engineer and a technical trainer, my mission is to build ro
 |---|---|
 | Designing comprehensive modules bridging theoretical MCA concepts with practical modern stack applications. | Training developers to leverage LLMs for rapid prototyping, debugging, and system architecture. |
 
----
+<br/>
 
 ## CORE EXPERTISE
 
@@ -79,10 +82,11 @@ As both a full-stack engineer and a technical trainer, my mission is to build ro
 
 </div>
 
+<br/>
+
 ---
 
 ## TECHNICAL SKILLS & TOOLSTACK
-
 ### Engineering with precision.
 
 A comprehensive overview of my technical capabilities, ranging from foundational web technologies to advanced AI integration workflows.
@@ -122,7 +126,7 @@ A comprehensive overview of my technical capabilities, ranging from foundational
 </div>
 
 - **Cross-Platform Framework:** Flutter (iOS & Android)
-- **Key Features:** OTA Updates, Cross-Platform UI Component Design, Device-Level Feature Integration
+- **Key Features & Capabilities:** Over-the-Air (OTA) Updates, Cross-Platform UI Component Design, Device-Level Feature Integration
 
 **Desktop Development**
 
@@ -132,36 +136,40 @@ A comprehensive overview of my technical capabilities, ranging from foundational
 
 </div>
 
-- **Cross-Platform Framework:** Flutter (Windows, macOS, Linux)
+- **Cross-Platform Framework:** Flutter (Desktop for Windows, macOS, and Linux)
 - **Web-to-Desktop Wrappers:** Electron, Tauri (Vite / React integrations)
+
+<br/>
 
 ### 02 · Operations, Tools & Deployment
 
 <div align="center">
 
-| Version Control | Containerization | Cloud Hosting | Edge Networks | API Testing | Design |
+| Version Control | Containerization | Cloud Hosting | Edge Networks | API Testing | Design Proto |
 |:---:|:---:|:---:|:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=git,github&theme=dark" /> | <img src="https://skillicons.dev/icons?i=docker&theme=dark" /> | <img src="https://skillicons.dev/icons?i=vercel,netlify&theme=dark" /> | <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" /> | <img src="https://skillicons.dev/icons?i=postman&theme=dark" /> | <img src="https://skillicons.dev/icons?i=figma&theme=dark" /> |
-| Git, GitHub | Docker | Vercel, Netlify, Hostinger | Cloudflare | Postman | Figma |
+| <img src="https://skillicons.dev/icons?i=git,github&theme=dark" alt="Git" /> | <img src="https://skillicons.dev/icons?i=docker&theme=dark" alt="Docker" /> | <img src="https://skillicons.dev/icons?i=vercel,netlify&theme=dark" alt="Cloud Hosting" /> | <img src="https://skillicons.dev/icons?i=cloudflare&theme=dark" alt="Edge Networks" /> | <img src="https://skillicons.dev/icons?i=postman&theme=dark" alt="Postman" /> | <img src="https://skillicons.dev/icons?i=figma&theme=dark" alt="Figma" /> |
+| Git, GitHub | Docker | Vercel, Netlify, Hostinger | Cloudflare | Postman | Figma, Open Design |
 
 </div>
+
+<br/>
 
 ### 03 · AI Tools & Hyper-Production Pipeline
 
 Leveraging artificial intelligence to accelerate development cycles and generate robust, scalable UI components.
 
-**1. Visual Asset Generation & Layout Mocking**
+**1. Visual Asset Gen & Layout Mocking**
 
-- **Midjourney & Stable Diffusion:** Cinematic textures, visual assets, and high-resolution photography.
-- **DALL-E:** Concept ideation, context-aware imagery, and text-within-image prototyping.
+- **Midjourney & Stable Diffusion (WebUI/ComfyUI):** Cinematic textures, visual assets, and high-resolution photography.
+- **DALL-E:** Fast concept ideation, context-aware imagery, and precise text-within-image prototyping.
 - **Generative Layouts:** Combining visual engines with Figma to rapidly mock production layouts.
 
 **2. Prompt Engineering & Optimization**
 
-- **Prompt Architecture:** Structured text prompts, aspect ratios, negative parameters, lighting and lens dynamics.
-- **Inpainting & Outpainting:** Modifying visual assets, extending canvases, and removing backgrounds.
+- **Prompt Architecture:** Crafting structured text prompts (seeds, aspect ratios, negative parameters, lighting/lens dynamics).
+- **Inpainting & Outpainting:** Modifying visual assets, extending canvases, and removing backgrounds via Photoshop Generative Fill and AI extractors.
 
-**3. AI-Assisted Development & Engineering**
+**3. AI-Assisted Dev & Engineering**
 
 <div align="center">
 
@@ -170,25 +178,26 @@ Leveraging artificial intelligence to accelerate development cycles and generate
 </div>
 
 - **Code Intelligence:** ChatGPT, Claude, and Copilot for algorithmic design, schema architecture, API generation, and edge functions.
-- **AI Tool Building:** Utilities like PromptBuddy and Folient for parsing AI outputs, compiling dynamic static sites, and managing zero-backend deployments.
+- **AI Tool Building:** Utilities like PromptBuddy and Folient that parse AI outputs, compile dynamic static sites, and manage zero-backend deployments.
 
 **4. Hyper-Production Workflow Strategy**
 
-- **Accelerated Pipeline:** Generating asset packs, UI components, and backend boilerplates in parallel, reducing development cycles without sacrificing architecture.
+- **Accelerated Pipeline:** Replacing slow design-to-code cycles by generating asset packs, UI components, and backend boilerplates in parallel—reducing launch times from weeks to days without sacrificing architecture.
+
+<br/>
 
 ---
 
 ## PROFESSIONAL JOURNEY
-
 ### Experience & Impact.
+
+<br/>
 
 **2026 — Present**
 
 ### Technical Trainer @ Saveetha Engineering College
 
-Designing and delivering technical modules covering web and mobile application architectures, modern frameworks, and system design.
-
-Mentoring students and aspiring developers to master full-stack concepts, bridging academic theory with production-grade software standards.
+Designing and delivering advanced technical modules covering web and mobile application architectures, modern frameworks, and system design. Mentoring students and aspiring developers to master full-stack concepts, bridging the gap between academic theory and production-grade software standards.
 
 > **Impact:** Authored industry-aligned training modules tailored to fast-track hands-on implementation in high-performance web systems.
 
@@ -198,15 +207,13 @@ Mentoring students and aspiring developers to master full-stack concepts, bridgi
 
 **2024 — Present**
 
-### Freelance Full-Stack & AI Development Specialist @ Independent Studio
+### Freelance Full-Stack & AI Hyper-Production Specialist @ Self-Employed / Independent Studio
 
-Architecting custom digital solutions, high-converting web landing platforms, and mobile applications using AI-driven development workflows.
+Architecting custom digital solutions, high-converting web landing platforms, and mobile apps for clients using AI-driven hyper-production workflows. Integrating custom generative AI pipelines into modern web applications to accelerate layout prototyping, design-to-code execution, and interactive asset creation.
 
-Integrating generative AI pipelines into modern web applications to accelerate layout prototyping, design-to-code execution, and interactive asset creation.
+> **Impact:** Reduced product delivery and development cycles by 40% through AI-assisted coding, dynamic prompt architectures, and automated edge deployments.
 
-> **Impact:** Reduced product delivery and development cycles through AI-assisted coding, dynamic prompt architectures, and automated edge deployments.
-
-`React` `Flutter` `Node.js` `Generative AI` `Tailwind CSS` `Firebase`
+`React` `Flutter` `Node.js` `Generative AI Engines` `Tailwind CSS` `Firebase`
 
 <br/>
 
@@ -214,74 +221,95 @@ Integrating generative AI pipelines into modern web applications to accelerate l
 
 ### Full-Stack & Mobile Developer @ Independent / Enterprise Projects
 
-Architected web applications, mobile tools, and cross-platform ecosystems with an emphasis on seamless user experience.
+Architected scalable web applications, mobile tools, and cross-platform ecosystems with an emphasis on seamless client-side user experience. Built end-to-end applications from database schemas to client frontends while executing automated test suites and backend integrations.
 
-Built end-to-end applications from database schemas to client frontends while executing automated test suites and backend integrations.
-
-> **Impact:** Optimized reporting module query performance and deployed serverless architectures across global edge networks.
+> **Impact:** Optimized core reporting module query performance by 25% and deployed zero-backend serverless architectures across global edge networks.
 
 `React` `Python` `Node.js` `FastAPI` `MySQL` `REST APIs` `Flutter`
 
+<br/>
+
 ---
 
-# GITHUB ACTIVITY & ANALYTICS
+## GITHUB ACTIVITY & ANALYTICS
+### Engineering in Motion. Contributions in Progress.
 
-### Consistency. Contributions. Code.
-
-A live overview of my development activity, coding consistency, open-source contributions, and technology distribution.
-
-<div align="center">
-
-### GITHUB OVERVIEW
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abhijith-web-dev&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" alt="GitHub Statistics" />
-
-<img width="49%" src="https://streak-stats.demolab.com?user=Abhijith-web-dev&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
-
-<br/><br/>
-
-### LANGUAGE DISTRIBUTION
-
-<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhijith-web-dev&layout=compact&theme=transparent&hide_border=true&langs_count=8" alt="Top Languages" />
-
-<br/><br/>
-
-### CONTRIBUTION ACTIVITY
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abhijith-web-dev&theme=github-compact&hide_border=true&area=true" alt="GitHub Activity Graph" />
+A live overview of my development activity, repository contributions, coding consistency, and open-source engagement.
 
 <br/>
 
-### CONTRIBUTION GRID
+### 01 · GitHub Performance
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Abhijith-web-dev&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub Performance" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=Abhijith-web-dev&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
+
+</div>
+
+<br/>
+
+### 02 · Development Languages
+
+<div align="center">
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abhijith-web-dev&layout=compact&langs_count=8&theme=transparent&hide_border=true" alt="Technology Distribution" />
+
+</div>
+
+<br/>
+
+### 03 · Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Abhijith-web-dev&bg_color=00000000&color=F0673A&line=F0673A&point=BFF03A&area=true&area_color=F0673A&hide_border=true&custom_title=Contribution%20Activity" alt="GitHub Contribution Activity Graph" />
+
+</div>
+
+<br/>
+
+### 04 · Contribution Grid
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Abhijith-web-dev/Abhijith-web-dev/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Abhijith-web-dev/Abhijith-web-dev/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/Abhijith-web-dev/Abhijith-web-dev/output/github-contribution-grid-snake.svg" width="100%">
+  <img src="https://raw.githubusercontent.com/Abhijith-web-dev/Abhijith-web-dev/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Grid Animation" />
 </picture>
-
-<br/><br/>
-
-### PROFILE VISITORS
-
-<img src="https://komarev.com/ghpvc/?username=Abhijith-web-dev&label=PROFILE%20VIEWS&color=F0673A&style=flat-square" alt="Profile Views" />
 
 </div>
 
----
+<br/>
 
-## LET'S BUILD SOMETHING TOGETHER
+### 05 · Developer Activity Metrics
 
 <div align="center">
+
+![Profile Views](https://komarev.com/ghpvc/?username=Abhijith-web-dev&label=PROFILE%20VIEWS&color=F0673A&style=flat-square)
+![GitHub Followers](https://img.shields.io/github/followers/Abhijith-web-dev?label=FOLLOWERS&style=flat-square&color=121212)
+![Public Repositories](https://img.shields.io/badge/Public%20Repositories-GitHub-121212?style=flat-square&logo=github)
+
+</div>
+
+<br/>
+
+> **Engineering Philosophy:** Consistent iteration, measurable progress, and building software that creates meaningful impact.
+
+<br/>
+
+---
+
+<div align="center">
+
+## LET'S BUILD SOMETHING TOGETHER
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-0d0d0d?style=for-the-badge&logo=firefox&logoColor=white)](https://abhijith-dev-io.web.app/)
 [![GitHub](https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abhijith-web-dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abhijith-s-354b5b382)
 [![Email](https://img.shields.io/badge/Email-0d0d0d?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abhisatheesan119@gmail.com)
-
-<br/>
-
-**Open to collaborations, freelance projects, and innovative engineering opportunities.**
 
 <br/>
 
